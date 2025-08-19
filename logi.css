@@ -1,0 +1,40 @@
+body{
+    background-color: rgb(47, 124, 47);
+}
+.lg{
+    display: block;
+    height: 300px;
+    width: 300px;
+    background-color: rgba(249, 249, 251, 0.863);
+    margin-top: 200px;
+    margin-left: 600px;
+    border-radius: 30px;
+    box-shadow: 3px 3px 8px rgb(177, 198, 135);
+}
+
+h2{
+    text-align: center;
+}
+.for{
+    text-transform: none;
+    margin-top: 10px;
+   text-align: center;
+   margin-left: 60px;
+}
+#btn{
+    height: 25px;
+    width:167px;
+    background-color: blueviolet;
+}
+#btn:hover{
+    height: 30px;
+   width: 175px;
+}
+#home {
+    display: block;
+    margin-top: 50px;
+    margin-left: 20px;
+    text-decoration: none;
+    color: rgb(238, 100, 100);
+    font-size: large;
+}
