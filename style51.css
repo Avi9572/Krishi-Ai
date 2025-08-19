@@ -1,0 +1,130 @@
+
+    body { 
+        margin:0;
+         font-family:Arial, sans-serif;
+         }
+    .bod{
+       background:url('agree.jpg')   fixed;
+       background-size: 1500px 1000px;
+    }
+    
+    nav {
+        margin-top: -100px;
+        position: fixed;
+        width: 1450px;
+        height: 70px;
+         background:#2e7d32; 
+         color:white;
+          padding:15px 50px;
+           display:flex;
+            justify-content:space-between; 
+            align-items:center;
+         }
+     nav:hover{
+        background-color: rgb(151, 100, 100);
+        transition: 0.1s;
+     }
+    nav a { 
+        color:white;
+        margin:0 15px; 
+        text-decoration:none;
+     }
+    nav a:hover { 
+        color: black;
+        text-decoration:underline;
+        text-decoration-color: black ;
+     }
+    .hero { 
+        margin-top: 100px;
+         color:rgb(198, 14, 14); 
+         text-align:center;
+          padding:100px 20px;
+         }
+    .hero h1 {
+         font-size:3em; margin-bottom:20px;
+         }
+    .btn { 
+        background:#43a047;
+         color:white;
+          padding:12px 25px;
+           border:none; border-radius:5px;
+            margin:10px; cursor:pointer;
+          
+         }
+         .btn:hover{
+            border-radius: 5px;
+            box-shadow: 2px 2px 3px rgb(106, 52, 87);
+            background-color: rgb(10, 51, 101);
+             border: 3px solid purple;
+             color: rgb(190, 185, 185);
+            transition: 0.2s;
+         }
+    .section { 
+        padding:60px 20px;
+         text-align:center; 
+         color: rgb(7, 5, 0);
+        }
+        .sec{
+            padding:60px 20px;
+            text-align: center;
+            color: white;
+        }
+        .card:hover{
+            border: 3px solid black;
+            color: rgb(173, 228, 63);
+            background-color: #2e7d32;
+            transition-duration: 0.4s;
+            box-shadow: 2px 3px 3px rgb(73, 109, 19);
+            
+        }
+    .features { 
+        display:flex; 
+        flex-wrap:wrap;
+         justify-content:center; 
+         gap:20px; 
+        }
+        #we{
+           text-decoration: none;
+        }
+    .card {
+         background:#f5f5f5; 
+         padding:20px; border-radius:10px; 
+         width:250px;
+         
+         }
+    footer { 
+        background:#2e7d32;
+         color:white;
+          text-align:center;
+           padding:20px; 
+           margin-top:50px;
+         }
+.logo h2 {
+  font-size: 32px;
+  font-weight: bold;
+  display: inline-block;
+  cursor: default;
+}
+.logo h2 span {
+  display: inline-block;
+  animation: colorRun 2s linear infinite;
+}
+
+@keyframes colorRun {
+  0%   { color: #ff0000; }   /* red */
+  25%  { color: #ff9800; }   /* orange */
+  50%  { color: #4caf50; }   /* green */
+  75%  { color: #2196f3; }   /* blue */
+  100% { color: #ff0000; }   /* back to red */
+}
+.logo h2 span:nth-child(1) { animation-delay: 0s; }
+.logo h2 span:nth-child(2) { animation-delay: 0.2s; }
+.logo h2 span:nth-child(3) { animation-delay: 0.4s; }
+.logo h2 span:nth-child(4) { animation-delay: 0.6s; }
+.logo h2 span:nth-child(5) { animation-delay: 0.8s; }
+.logo h2 span:nth-child(6) { animation-delay: 1s; }
+.logo h2 span:nth-child(7) { animation-delay: 1.2s; }
+.logo h2 span:nth-child(8) { animation-delay: 1.4s; }
+.logo h2 span:nth-child(9) { animation-delay: 1.6s; }
+.logo h2 span:nth-child(10){ animation-delay: 1.8s; }
+
